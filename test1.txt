@@ -1,0 +1,1 @@
+[{"dept":"MCA","sem":3},{"dept":"MBA","sem":4}]
